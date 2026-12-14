@@ -29,7 +29,7 @@ A priorização considera os estudantes com maiores dificuldades. O acompanhamen
 | Rogério Carvalho da Silva | 2612200 | Product Owner |
 | Eduardo Henrique de Sousa Silva | 2520231 | Scrum Master |
 | Sâmila Fortunato da Silva | 2520225 | Developer |
-| Gabriel de Castro dos Anjos | 2610966 | Developer |
+| Gabriel de Castro dos Anjos | — | Developer |
 | Rayssa Ester Silva de Moraes | 2520496 | Developer |
 
 ## Como acessar
