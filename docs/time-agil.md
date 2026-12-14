@@ -7,7 +7,7 @@
 | Rogério Carvalho da Silva | 2612200 | Product Owner | Priorizar o Product Backlog e esclarecer o valor das entregas. |
 | Eduardo Henrique de Sousa Silva | 2520231 | Scrum Master | Facilitar Scrum, apoiar na remoção de impedimentos e na melhoria do fluxo. |
 | Sâmila Fortunato da Silva | 2520225 | Developer | Produzir e verificar entregas de documentação, prototipação, testes e desenvolvimento. |
-| Gabriel de Castro dos Anjos | 2610966 | Developer | Produzir e verificar entregas de documentação, prototipação, testes e desenvolvimento. |
+| Gabriel de Castro dos Anjos | — | Developer | Produzir e verificar entregas de documentação, prototipação, testes e desenvolvimento. |
 | Rayssa Ester Silva de Moraes | 2520496 | Developer | Produzir e verificar entregas de documentação, prototipação, testes e desenvolvimento. |
 
 ## Definition of Ready
